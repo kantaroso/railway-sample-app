@@ -48,8 +48,8 @@ docker-compose up -d
 
 3. アプリケーションにアクセス:
 ```
-API: http://localhost:8000
-Docs: http://localhost:8000/docs
+API: http://localhost:8111
+Docs: http://localhost:8111/docs
 ```
 
 ### Python 環境での実行（without Docker）
@@ -111,7 +111,7 @@ railway up
 
 ### ユーザー作成
 ```bash
-curl -X POST http://localhost:8000/api/users \
+curl -X POST http://localhost:8111/api/users \
   -H "Content-Type: application/json" \
   -d '{
     "name": "John Doe",
@@ -121,12 +121,12 @@ curl -X POST http://localhost:8000/api/users \
 
 ### ユーザー一覧取得
 ```bash
-curl http://localhost:8000/api/users
+curl http://localhost:8111/api/users
 ```
 
 ### ユーザー詳細取得
 ```bash
-curl http://localhost:8000/api/users/1
+curl http://localhost:8111/api/users/1
 ```
 
 ## 開発
@@ -137,7 +137,7 @@ curl http://localhost:8000/api/users/1
 ```
 DATABASE_URL=postgresql://user:password@localhost:5432/railwaydb
 HOST=0.0.0.0
-PORT=8000
+PORT=8111
 ```
 
 ## ライセンス
